@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "hls.js": "^1.6.10",
+    "mui-player": "^1.8.1",
+    "vconsole": "^3.15.1"
+  }
+}
